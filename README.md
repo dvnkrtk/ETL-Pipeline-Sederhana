@@ -121,7 +121,7 @@ coverage report
 
 ---
 
-## 🔐 Konfigurasi Google Sheets API
+## Konfigurasi Google Sheets API
 
 Tambahkan file credential Google Sheets API:
 
@@ -140,13 +140,3 @@ Pastikan credential tersebut sudah terhubung dengan Google Cloud Project dan Goo
 | Basic T-Shirt | 120000 | 4.5 | Black | M | Men |
 
 ---
-
-## Author
-
-**Devina Kartika**  
-Teknik Informatika — Institut Teknologi Sumatera (ITERA)
-
----
-
-## Lisensi
-Proyek ini dibuat untuk kebutuhan pembelajaran dan submission kelas Dicoding.
