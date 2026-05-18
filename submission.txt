@@ -1,0 +1,37 @@
+# Submission Proyek ETL Pipeline - Fashion Studio
+
+Berikut adalah panduan lengkap untuk menjalankan skrip ETL pipeline, pengujian (unit test & coverage), serta informasi repositori data yang digunakan dalam proyek ini.
+
+## 1. Cara Menjalankan Skrip ETL Pipeline
+Pastikan Anda sudah berada di direktori utama proyek dan telah menyiapkan *virtual environment*.
+
+Langkah-langkah:
+1. Instal seluruh dependensi pustaka yang dibutuhkan dengan menjalankan perintah:
+   `pip install -r requirements.txt`
+2. Eksekusi program utama untuk menjalankan proses *Extract* (dari 50 halaman web), *Transform* (pembersihan data), dan *Load* secara otomatis dengan perintah:
+   `python main.py`
+
+
+## 2. Cara Menjalankan Unit Test
+Pengujian kode dilakukan pada fungsi di dalam modul `utils` menggunakan library `pytest` dan teknik *mocking* (tidak melakukan *request* HTTP secara nyata).
+
+Perintah untuk menjalankan unit test:
+`python -m pytest tests/`
+
+## 3. Cara Menjalankan Test Coverage
+Test coverage digunakan untuk melihat persentase cakupan kode yang berhasil diuji. Proyek ini telah dirancang untuk memenuhi kriteria Advanced (Coverage 80 - 100%).
+
+Perintah untuk mengecek test coverage:
+`python -m pytest --cov=utils tests/`
+
+## 4. Informasi Repositori Data
+Setelah `main.py` berhasil dieksekusi, data yang sudah bersih akan disimpan secara otomatis ke dalam 3 jenis repositori berikut:
+
+* Google Sheets:
+  https://docs.google.com/spreadsheets/d/1QQDGi5b72O8eSGL-3a8HMVUZVvfTncvCS3DGgUVatiI/edit?usp=sharing
+
+* PostgreSQL URL Connection:
+  postgresql://postgres:12345@localhost:5432/dicoding_etl
+
+* Flat File (CSV):
+  Tersimpan secara otomatis di dalam direktori utama dengan nama `products.csv`.
